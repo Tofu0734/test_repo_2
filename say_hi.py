@@ -1,2 +1,3 @@
+naem = input()
 for i in range(1000):
-    print("hi")
+    print(f"hi, {naem}")
